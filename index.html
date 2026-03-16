@@ -26,8 +26,8 @@
   --rule:rgba(13,14,18,.1);
 
   /* accents */
-  --amber:#E8A030;
-  --amber2:#F5C060;
+  --amber:#05c29c;
+  --amber2:#005751;
   --amber-dim:rgba(232,160,48,.12);
   --blush:#E86B5F;
   --teal:#2A7B8C;
@@ -636,6 +636,11 @@ footer{background:var(--ink2);border-top:1px solid rgba(255,255,255,.05);padding
 .fbl{display:flex;gap:18px;}
 @media(max-width:900px){footer{padding:48px 24px 0;}.foot-g{grid-template-columns:1fr 1fr;gap:28px;}.foot-brand{grid-column:span 2;}.foot-bot{flex-direction:column;gap:8px;text-align:center;}}
 @media(max-width:500px){.foot-g{grid-template-columns:1fr;}.foot-brand{grid-column:1;}}
+.logo img{
+  height:40px;
+  width:auto;
+  display:block;
+}
 </style>
 </head>
 <body>
@@ -646,7 +651,9 @@ footer{background:var(--ink2);border-top:1px solid rgba(255,255,255,.05);padding
 
 <!--===== NAV =====-->
 <nav id="nav">
-  <div class="logo">LOGO<em>.</em></div>
+  <div class="logo">
+    <img src="./VG-1a.png" alt="Company Logo">
+  </div>
   <ul class="nav-ul">
     <li><a href="#about">About</a></li>
     <li><a href="#services">Services</a></li>
@@ -675,10 +682,10 @@ footer{background:var(--ink2);border-top:1px solid rgba(255,255,255,.05);padding
   <div class="hero-left">
     <div class="eb">Precision AI Data Labelling</div>
     <h1 class="hero-h">
-      Training data<br/>
-      that <em>makes</em><br/>
-      <strong>AI smarter.</strong>
-    </h1>
+  Fueling<br/>
+  <em>Next-Gen</em><br/>
+  <strong>Artificial Intelligence.</strong>
+</h1>
     <p class="hero-sub">Human expertise at machine scale — image annotation, RLHF, LiDAR 3D, NLP, and medical imaging with 99.2% guaranteed accuracy.</p>
     <div class="hero-acts">
       <a href="#services" class="btn-fill">Explore Services <span>↗</span></a>
@@ -1225,7 +1232,7 @@ footer{background:var(--ink2);border-top:1px solid rgba(255,255,255,.05);padding
 </section>
 
 <!--===== FOOTER =====-->
-<footer>
+<!-- <footer>
   <div class="W" style="padding:0;">
     <div class="foot-g">
       <div class="foot-brand">
@@ -1276,7 +1283,7 @@ footer{background:var(--ink2);border-top:1px solid rgba(255,255,255,.05);padding
       <div class="fbl"><a href="#">Privacy</a><a href="#">Terms</a><a href="#">Cookies</a></div>
     </div>
   </div>
-</footer>
+</footer> -->
 
 <script>
 /* ── CURSOR ── */
